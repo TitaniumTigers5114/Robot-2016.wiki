@@ -1,4 +1,4 @@
-# [Welcome to the Robot=2016 Wiki!](https://github.com/TitaniumTigers5114/Robot-2016/wiki)
+# [Welcome to the Robot-2016 Wiki!](https://github.com/TitaniumTigers5114/Robot-2016/wiki)
 Here you can find several useful resources for the development of robot code within the Team 5114 programming team.
 Before you get started writing code, it's crucial that you read the contents of this wiki.
 
