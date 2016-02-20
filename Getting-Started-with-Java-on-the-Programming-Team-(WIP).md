@@ -10,3 +10,7 @@ This article is a useful resource for a new member of the team 5114 programming 
 * Contributing
 
 
+# Getting Java Set Up
+
+
+
