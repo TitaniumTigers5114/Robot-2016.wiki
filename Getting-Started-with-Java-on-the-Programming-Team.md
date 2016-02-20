@@ -2,7 +2,11 @@ This article is a useful resource for a new member of the team 5114 programming 
 
 
 # _Contents_
- **Installing Java**
- **Getting Eclipse Set Up**
+* Getting Java Set Up
+* Getting Eclipse Set Up
+* Setting Up FIRST Repos
+* Getting The Robot Code
+* Learning
+* Contributing
 
 
